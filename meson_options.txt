@@ -1,0 +1,10 @@
+option('enable_tests', type : 'boolean', value : true,
+       description : 'Enable building and running tests')
+
+option('debug_mode', type : 'boolean', value : false,
+       description : 'Enable debug mode with additional logging')
+
+option('optimization_level', type : 'combo',
+       choices : ['0', '1', '2', '3', 's'],
+       value : '2',
+       description : 'Optimization level for release builds')
